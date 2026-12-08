@@ -52,5 +52,6 @@ Building useful things and learning in public.
 </p>
 
 <a href="https://github.com/rahulgaur2908">GitHub</a>
+<a href="https://www.linkedin.com/in/rahul-gaur-777a97381">Linkedin</a>
 
 <p align="center"><sub>Rahul Gaur · DevOps profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=rahulgaur2908">GitSkins</a></sub></p>
