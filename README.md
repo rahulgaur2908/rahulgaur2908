@@ -4,12 +4,11 @@
   <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=rahulgaur2908"><img src="https://www.gitskins.com/api/section/hero?username=rahulgaur2908&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F211530087%3Fv%3D4" alt="rahulgaur2908 hero visual" /></a>
 </p>
 
-**Rahul Gaur** · Frontend or full-stack engineer
+**Rahul Gaur** · JAVA Devloper
 
 ## Operating principles
 
-<pre><code>ROLE        = Frontend or full-stack engineer
-LOCATION    = remote
+<pre><code>ROLE        = Java Devloper
 PUBLIC_REPOS = 8
 COMMUNITY   = 1 followers</code></pre>
 
